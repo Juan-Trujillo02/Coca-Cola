@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Invest in Coca-Cola — Investor Fair 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-grid"></div>
+
+    <!-- Logo placeholder top left -->
+    <div class="brand-bar">
+        <div class="logo-slot">
+            <img src="img/Coca-Cola_logo.svg.png" alt="Coca-Cola Logo" style="height:40px; object-fit:contain;">
+        </div>
+      <span class="brand-tagline">Investor Fair Presentation · 2026</span>
+    </div>
+
+    <div class="hero-content">
+      <!-- Phone / image placeholder -->
+      <div class="hero-phone-slot">
+        <div class="phone-frame" style="overflow:hidden; padding:0;">
+            <img src="img/a-can-of-coca-cola-drink-isolated-free-png.webp" alt="Coca-Cola Product" style="width:100%; height:100%; object-fit:cover; border-radius:26px;">
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-eyebrow">The World's Most Recognized Brand</p>
+        <h1>Invest in<br><span class="red-word">Coca-Cola</span></h1>
+        <p class="hero-sub">A data-driven case for one of the safest long-term investments on the planet.</p>
+        <button id="exploreBtn" class="cta-btn">
+          <span>Explore Financial Results</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- WHY COCA-COLA -->
+  <section class="section why-section">
+    <div class="section-inner">
+      <div class="why-text">
+        <p class="section-label">Overview</p>
+        <h2>Why Coca-Cola?</h2>
+        <p>Coca-Cola operates in more than <strong>200 countries</strong>, owning some of the world's most recognized consumer brands. Throughout 2023 and 2024, the company delivered consistent financial growth, strong operational efficiency, and outstanding profitability — signals that make it one of the most attractive long-term investments available.</p>
+        <p>With a portfolio spanning sparkling beverages, water, juices, and sports drinks, Coca-Cola's revenue diversification shields investors from single-market volatility while maintaining exceptional global scale.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num">200+</span>
+          <span class="stat-lbl">Countries of operation</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">$47B</span>
+          <span class="stat-lbl">Net Revenue 2024</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">$8.5B</span>
+          <span class="stat-lbl">Net Income 2024</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">+6.2%</span>
+          <span class="stat-lbl">Net Income Growth</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INCOME STATEMENT TABLE -->
+  <section class="section financials-section" id="financials">
+    <div class="section-inner">
+      <p class="section-label">Financial Data</p>
+      <h2>Income Statement Summary</h2>
+      <p class="section-intro">All figures in millions USD. Data sourced from Coca-Cola's official annual reports.</p>
+
+      <div class="table-wrap">
+        <table class="fin-table">
+          <thead>
+            <tr>
+              <th>Concept</th>
+              <th>2023</th>
+              <th>2024</th>
+              <th>Variation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#e41c23"></span>Net Revenue (Sales)</td>
+              <td>$45,754M</td>
+              <td>$47,061M</td>
+              <td><span class="badge-up">↑ 2.9%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#ff8c42"></span>Cost of Goods Sold</td>
+              <td>$18,949M</td>
+              <td>$19,382M</td>
+              <td><span class="badge-up">↑ 2.3%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#ffd166"></span>Gross Profit</td>
+              <td>$26,805M</td>
+              <td>$27,679M</td>
+              <td><span class="badge-up">↑ 3.3%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#06d6a0"></span>Operating Expenses</td>
+              <td>$14,973M</td>
+              <td>$15,215M</td>
+              <td><span class="badge-up">↑ 1.6%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#118ab2"></span>Operating Income</td>
+              <td>$11,832M</td>
+              <td>$12,464M</td>
+              <td><span class="badge-up">↑ 5.3%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#e41c23"></span>Financial Expenses</td>
+              <td>$1,997M</td>
+              <td>$2,143M</td>
+              <td><span class="badge-neutral">↑ 7.3%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#06d6a0"></span>Pre-Tax Income</td>
+              <td>$10,285M</td>
+              <td>$10,921M</td>
+              <td><span class="badge-up">↑ 6.2%</span></td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#888"></span>Income Tax</td>
+              <td>$2,249M</td>
+              <td>$2,386M</td>
+              <td><span class="badge-neutral">↑ 6.1%</span></td>
+            </tr>
+            <tr class="highlight-row">
+              <td class="concept-cell"><span class="concept-dot" style="background:#fff"></span><strong>Net Income</strong></td>
+              <td><strong>$8,036M</strong></td>
+              <td><strong>$8,535M</strong></td>
+              <td><span class="badge-up strong-badge">↑ 6.2%</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-note">Revenue grew despite global currency headwinds, reflecting the strength of Coca-Cola's pricing power and brand loyalty.</p>
+    </div>
+  </section>
+
+  <!-- COMPARATIVE ANALYSIS TABLE -->
+  <section class="section comparative-section">
+    <div class="section-inner">
+      <p class="section-label">Margins &amp; Profitability</p>
+      <h2>Comparative Analysis</h2>
+      <p class="section-intro">Key performance indicators highlighting Coca-Cola's improving margins from 2023 to 2024.</p>
+
+      <div class="table-wrap">
+        <table class="fin-table comp-table">
+          <thead>
+            <tr>
+              <th>Indicator</th>
+              <th>2023</th>
+              <th>2024</th>
+              <th>Analysis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#e41c23"></span>Sales</td>
+              <td>$45.8B</td>
+              <td>$47.1B</td>
+              <td class="analysis-cell">Revenue grew through global expansion and strategic price adjustments.</td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#118ab2"></span>Operating Income</td>
+              <td>$11.8B</td>
+              <td>$12.5B</td>
+              <td class="analysis-cell">Company improved operational efficiency across all segments.</td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#06d6a0"></span>Net Income</td>
+              <td>$8.0B</td>
+              <td>$8.5B</td>
+              <td class="analysis-cell">Solid earnings growth driven by volume, pricing, and cost discipline.</td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#ffd166"></span>Operating Margin</td>
+              <td>25.9%</td>
+              <td>26.5%</td>
+              <td class="analysis-cell">Margin expansion reflects better cost control and operating leverage.</td>
+            </tr>
+            <tr class="highlight-row">
+              <td class="concept-cell"><span class="concept-dot" style="background:#fff"></span><strong>Net Margin</strong></td>
+              <td><strong>17.6%</strong></td>
+              <td><strong>18.1%</strong></td>
+              <td class="analysis-cell strong-analysis">Higher final profitability — more dollars of profit per dollar of revenue.</td>
+            </tr>
+            <tr>
+              <td class="concept-cell"><span class="concept-dot" style="background:#ff8c42"></span>Financial Expenses</td>
+              <td>$2.0B</td>
+              <td>$2.1B</td>
+              <td class="analysis-cell">Slight increase due to higher debt service and rising interest rates.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINANCIAL ANALYSIS CARDS -->
+  <section class="section analysis-section">
+    <div class="section-inner">
+      <p class="section-label">Investment Case</p>
+      <h2>Financial Analysis</h2>
+      <p class="section-intro">Four pillars that define Coca-Cola's investment appeal.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">📈</div>
+          <h3>Revenue Growth</h3>
+          <p>Net revenue climbed from $45.8B to $47.1B in a single year — a 2.9% increase driven by global pricing strategy and volume expansion across emerging markets.</p>
+          <div class="card-bar"><div class="card-bar-fill" style="width:62%"></div></div>
+          <span class="card-metric">$47.1B in 2024</span>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">💰</div>
+          <h3>Profitability</h3>
+          <p>Net income grew over 6.2% year-over-year, reaching $8.535B. The net margin expanded to 18.1%, demonstrating the company's ability to convert revenue into real profit.</p>
+          <div class="card-bar"><div class="card-bar-fill" style="width:78%"></div></div>
+          <span class="card-metric">18.1% Net Margin</span>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Operational Efficiency</h3>
+          <p>Operating income rose 5.3% while expenses grew only 1.6% — a clear sign that Coca-Cola is scaling profits faster than costs, improving its operating margin to 26.5%.</p>
+          <div class="card-bar"><div class="card-bar-fill" style="width:85%"></div></div>
+          <span class="card-metric">26.5% Op. Margin</span>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌍</div>
+          <h3>Investor Confidence</h3>
+          <p>Presence in 200+ countries, a century of brand equity, and consistent dividend payments make Coca-Cola one of the most reliable stocks for long-term portfolio stability.</p>
+          <div class="card-bar"><div class="card-bar-fill" style="width:95%"></div></div>
+          <span class="card-metric">200+ Countries</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PITCH SECTION -->
+  <section class="section pitch-section">
+    <div class="pitch-inner">
+      <div class="pitch-deco"></div>
+      <p class="section-label light-label">Final Pitch</p>
+      <h2>Why Should You Invest in Coca-Cola?</h2>
+      <div class="pitch-pillars">
+        <div class="pillar">
+          <span class="pillar-icon">🏆</span>
+          <h4>Brand Leadership</h4>
+          <p>The most recognized beverage brand on Earth, with a century of consumer trust.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon">📊</span>
+          <h4>Strong Financials</h4>
+          <p>Consistent double-digit billion revenue with improving margins year after year.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon">🌐</span>
+          <h4>Global Scale</h4>
+          <p>Operations in 200+ countries — true geographic diversification at its finest.</p>
+        </div>
+      </div>
+      <blockquote class="pitch-quote">
+        "Stability, growth, and worldwide recognition — a company built for the long run."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo-slot">
+        <span class="logo-placeholder-label sm">LOGO</span>
+      </div>
+      <p>Investor Fair Presentation · Coca-Cola Financial Analysis · 2026</p>
+      <p class="footer-note">Data sourced from Coca-Cola Company Annual Reports. For educational purposes only.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
